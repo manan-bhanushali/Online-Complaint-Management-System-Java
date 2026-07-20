@@ -1,0 +1,34 @@
+# Compiled class files
+*.class
+
+# Log files
+*.log
+logs/
+
+# Database / CSV data local overrides (keep sample directories, but ignore user-specific overrides if needed.
+# For this showcase, we will check in standard template/mock csv data but ignore temp lock files)
+*.tmp
+*.bak
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Eclipse
+.metadata/
+.classpath
+.project
+.settings/
+bin/
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+
+# OS-specific
+Thumbs.db
+.DS_Store
